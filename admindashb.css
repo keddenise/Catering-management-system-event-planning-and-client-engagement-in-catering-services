@@ -1,0 +1,185 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FFF3E0; /* Soft Peach background */
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100%;
+    background-color: #f35a2c; /* Warm coral orange */
+    color: white;
+    padding-top: 20px;
+    box-shadow: 4px 0 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.sidebar .logo {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+
+.sidebar h4 {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.sidebar .nav-link {
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: #ffcc80;
+    color: #e65100; 
+}
+/* Content Styles */
+.content {
+    margin-left: 260px;
+    padding: 30px;
+    flex-grow: 1;
+    background-color: #FFF3E0; 
+
+}
+
+.content h2 {
+    color: #E65100; 
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+/* Statistics Cards */
+.card {
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.card-header {
+    background-color:  #ffcc80; 
+    color: #E65100;
+    font-weight: bold;
+}
+
+.card-body {
+    background-color: #FFF8E1;
+    text-align: center;
+}
+
+.card h3 {
+    font-size: 2rem;
+    color: #E65100;
+}
+
+/* Calendar Section */
+.card-header {
+    background-color: #FFCC80;
+    color: #E65100;
+}
+
+
+/* Logout Button */
+.logout-btn {
+    position: relative;
+    top: 20px;
+    margin: 0 auto;
+    background-color: #FF7043;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 200px;  
+    display: block;  
+    transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: #D84315; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Modal Styling */
+.modal-content {
+    background-color: #FFF;
+    border: 1px solid #FFE0B2;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.modal-header {
+    background-color: #FF7043; 
+    color: #FEFEFE;
+    border-radius: 8px 8px 0 0;
+}
+/* Custom styles for the Pending Cancellation Requests button */
+#pendingCancellationButton {
+    background-color: #ff7043; 
+    color: white; 
+    border: none; 
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 16px; 
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover effect */
+#pendingCancellationButton:hover {
+    background-color: #e64a19; 
+    cursor: pointer; 
+}
+
+
+#pendingCancellationButton.collapsed {
+    background-color: #ffab91; 
+    color: #333; 
+}
+
+#pendingCancellationButton:focus {
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(255, 112, 67, 0.5); 
+}
+
+
+/* Media Query for Mobile */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        position: relative;
+        height: auto;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .content {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    table th, table td {
+        font-size: 0.9rem;
+    }
+
+    .btn-info, .btn-warning, .btn-danger, .btn-view {
+        font-size: 0.9rem;
+    }
+
+    .logout-btn {
+        width: 100%;  
+    }
+}

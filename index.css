@@ -1,0 +1,273 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff3e0;
+}
+
+a {
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+/* Header Styling */
+header {
+    background-color: #ff6f00;
+}
+
+header .logo {
+    font-size: 1.5rem;
+    color: #fefefe;
+}
+
+nav a:hover {
+    color: #ffcc80;
+}
+
+/* Main Section Styling */
+.main {
+    background-color: #ffecb3;
+    padding: 5rem 0;
+}
+
+.main h1 {
+    color: #e65100;
+}
+
+.btn-primary {
+    background-color: #ff7043;
+    border: none;
+}
+
+.btn-outline-primary {
+    color: #ff7043;
+    border-color: #ff7043;
+}
+
+.btn-primary:hover {
+    background-color: #d84315;
+}
+
+.btn-outline-primary:hover {
+    background-color: #ff7043;
+    color: #fff;
+}
+/* About Section Styling */
+.about-section {
+    background-color: #faf3e0;
+    padding: 5rem 0;
+}
+
+.about-section h2 {
+    color: #e65100;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.about-section p {
+    color: #6d4c41;
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.about-card {
+    position: relative;
+    background-color: #fff;
+    border: 1px solid #ffe0b2;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    overflow: hidden;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.about-card h5 {
+    color: #d84315;
+    font-size: 1.3rem;
+    margin-top: 1rem;
+}
+
+.about-card p {
+    color: #5d4037;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+}
+
+.card-bg-img {
+    position: absolute;
+    bottom: -20px;
+    right: -30px;
+    width: 100px;
+    height: 100px;
+    opacity: 0.15;
+    z-index: -1;
+}
+
+.highlight {
+    color: #ff7043;
+    font-weight: bold;
+}
+.uniform-img {
+    width: 100%; 
+    height: 250px; 
+    object-fit: cover; 
+    object-position: center; 
+}
+
+
+/* Main Section */
+.main {
+    background-color: #ffecb3;
+    padding: 5rem 0;
+}
+
+.main h1 {
+    color: #e65100;
+}
+
+.btn-primary {
+    background-color: #ff7043;
+    border: none;
+}
+
+.btn-outline-primary {
+    color: #ff7043;
+    border-color: #ff7043;
+}
+
+.btn-primary:hover {
+    background-color: #d84315;
+}
+
+.btn-outline-primary:hover {
+    background-color: #ff7043;
+    color: #fff;
+}
+
+/* Features Section Styling */
+#features {
+    background-color: #fff8e1;
+}
+
+#features h2 {
+    color: #e65100;
+}
+
+#features p {
+    color: #6d4c41;
+    font-size: 1.1rem;
+}
+
+.card {
+    border: none;
+    background-color: #ffecb3;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+    color: #d84315;
+    font-size: 1.4rem;
+}
+
+.card-text {
+    color: #5d4037;
+    font-size: 1rem;
+}
+
+
+/* Footer Styling */
+footer {
+    background-color: #ff6f00;  /* Orange background */
+    color: #ffffff;             /* White text */
+    padding: 2rem 0;            /* Vertical padding */
+    margin-top: auto;           /* Ensures footer stays at the bottom */
+    font-family: 'Arial', sans-serif; /* Clean and modern font */
+    border-top: 2px solid #fefefe; /* Subtle separation line */
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+footer .container p {
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+footer nav a {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-left: 1rem;
+    transition: color 0.3s ease;
+}
+
+footer nav a:hover {
+    color: #ffcc80;  /* Lighter shade on hover */
+    text-decoration: underline;
+}
+
+footer nav a:active {
+    color: #ffffff; /* Color change when the link is clicked */
+}
+@media (max-width: 768px) {
+    /* Reduce padding for sections */
+    .main, .about-section {
+        padding: 2rem 1rem;
+    }
+
+    /* Adjust header font size */
+    header .logo {
+        font-size: 1.2rem;
+        text-align: center;
+    }
+
+    /* Center-align navigation links and stack them */
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: block;
+        margin: 0.5rem 0;
+    }
+
+    /* Make cards occupy full width */
+    .card {
+        margin-bottom: 1rem;
+    }
+
+    /* Reduce font sizes for smaller screens */
+    .about-section h2,
+    .main h1,
+    #features h2 {
+        font-size: 1.8rem;
+    }
+
+    .about-section p,
+    #features p {
+        font-size: 0.9rem;
+    }
+
+    /* Adjust buttons */
+    .btn-primary, .btn-outline-primary {
+        font-size: 0.8rem;
+        padding: 0.5rem 1rem;
+    }
+
+    /* Footer */
+    footer .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer nav {
+        margin-top: 1rem;
+    }
+}

@@ -1,0 +1,164 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color:  #fff3e0; 
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin-top: 30px;
+    padding-left: 270px;  
+}
+
+.card {
+    margin-bottom: 30px;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+}
+
+/* Button Styles */
+.btn-primary {
+    background-color:#c23f17; 
+    border-color: #FF7043;
+}
+
+.btn-danger {
+    background-color: #E64A19; 
+    border-color: #E64A19;
+}
+
+.btn-warning {
+    background-color: #FFCC80; 
+    border-color: #FFCC80;
+}
+
+.error-message {
+    color: #D32F2F;
+    font-weight: bold;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100%;
+    background-color: #f35a2c; 
+    color: white;
+    padding-top: 20px;
+    box-shadow: 4px 0 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.sidebar .logo {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+
+.sidebar h4 {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.sidebar .nav-link {
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: #ffcc80; 
+    color: #e65100;
+}
+/* Content Styles */
+.content {
+    margin-left: 250px;
+    padding: 30px;
+    background-color: #FFECB3; 
+}
+
+
+
+/* Card Header and Body */
+.card-header {
+    background-color:  #ffcc80; 
+    color: #E65100;
+    font-weight: bold;
+}
+
+
+.card-body {
+    font-size: 1.1rem;
+    color: #6D4C41; 
+}
+
+h2 {
+    color: #E65100; 
+}
+
+
+
+/* Logout Button */
+.logout-btn {
+    position: relative;
+    top: 20px;
+    margin: 0 auto;
+    background-color: #FF7043;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 200px;  
+    display: block;  
+    transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: #D84315;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+}
+
+/* Adjusting the layout of the event, size, and menu item cards */
+.row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.col-md-4, .col-md-2 {
+    flex: 1;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.col-md-2 {
+    flex: 0.6;
+}
+
+/* Table Styling */
+.table td {
+    text-align: center;
+}
+
+th {
+    text-align: center;
+    vertical-align: middle;  
+}
+
+.table th, .table td {
+    padding: 10px; 
+}
+
